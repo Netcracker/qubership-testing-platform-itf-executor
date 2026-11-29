@@ -1,7 +1,7 @@
 ---
 
 # The workflow will generate the SBOM file for the repository
-# and vulerability scan report for the SBOM file using CycloneDX
+# and vulnerability scan report for the SBOM file using CycloneDX
 # The workflow will run on push to main branch and manually triggered workflows
 # The results will be stored in the action artifacts
 
@@ -17,4 +17,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "cdxgen"
-        uses: netcracker/qubership-workflow-hub/actions/cdxgen@main
+        uses: netcracker/qubership-workflow-hub/actions/cdxgen@e6afd0a6bcc4f24d73e3e4d5fb9a31ada009e3f1 # v2.8.2
